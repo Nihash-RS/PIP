@@ -68,9 +68,18 @@ print(type(student))
 
 numbers = [10, 20, 30, 40, 50]
 #          0   1   2   3   4
-numbers[0] = 200   #by index number 
-numbers.append(60) #to add elements
-numbers.remove(30) #to remove elements
-numbers[2] = 300
 print (numbers[0])
-
+numbers[0] = 200
+numbers
+#print (numbers)   #by index number 
+#numbers.append(60) #to add elements
+#print (numbers)
+#numbers.remove(30) #to remove elements
+#print (numbers)
+#print (numbers)
+#numbers[2] = 300
+#print (numbers)
+#numbers.pop(2)    #remove by index number
+#print (numbers)
+#numbers.clear()
+#print (numbers)
