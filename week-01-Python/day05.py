@@ -37,3 +37,26 @@ for i in range(1,6):
         break
     print(i)
 #loop control statements : break ,continue
+
+#Module:
+# a modle is a python file that contains functions or variables 
+# it helps us reuse code 
+# File name ends with .py
+
+import math 
+
+x = math.sqrt(16)
+y = math.factorial(5)
+print(x)
+print(y)
+
+def add(a,b):
+    return a+b
+
+def sub(a,b):
+    return a-b
+
+#simpley import the module 1 file 
+import module1
+
+add = module1.add(10,20)
