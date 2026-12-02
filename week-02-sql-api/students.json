@@ -1,0 +1,10 @@
+{
+    "rollno":1,
+    "name":"nihash",
+    "isPlace":true,
+    "company":{
+        "name":"TCS",
+        "ctc":5.5
+    },
+    "skills":["python","java","sql","React"]    
+}
