@@ -72,3 +72,31 @@ finally:  # Executes at the end
 
 #A module is a Python file that contains reusable functions, variables and classes.
 #Simple ga cheppalante, already ready ga unna code ni vere Python file lo use cheskovachu
+
+#string Methods help us change,search, or format text easily
+#upper() - converts all characters to uppercase
+#lower() - converts all characters to lowercase
+#strip() - removes whitespace from the beginning and end of a string
+#replace() - replaces a specified phrase with another specified phrase
+#split() - splits a string into a list
+#count() - returns the number of times a specified value occurs in a string
+#find() - searches the string for a specified value and returns the position of where it was found
+
+#text= "Nihash"
+#print(text.upper())
+
+text=input("Enter your name:").upper()
+print(text)
+text2=input("Enter your name:").strip()
+print(text2)
+text3="nihash pathan"
+print(text3.replace("pathan","cricketer"))
+
+text4="nihash pathan rahul kranthi"
+print=(text4.split())
+
+text5="nihash pathan rahul kranthi"
+print(text5.count("a"))
+
+
+x=
